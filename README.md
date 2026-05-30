@@ -130,7 +130,3 @@ O projeto usa MySQL local com duas tabelas principais criadas automaticamente pe
 
 - **usuarios** — id, nome, email, senha, foto_perfil, foto_capa
 - **games** — id, rawg_id, nome, capa, nota, genero, status, preco, nota_pessoal, user_id
-
-## 👨‍💻 Desenvolvido por
-
-**Miguel** — UNIFEOB — Disciplina de Desenvolvimento Mobile
